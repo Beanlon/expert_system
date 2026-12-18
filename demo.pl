@@ -4,7 +4,7 @@
 % Prints sample diagnose/2 results for the assignment.
 
 :- initialization(main, main).
-:- [expert_system].
+:- [expertSystem].
 
 main :-
     format("~n=== Computer Expert System — sample queries ===~n~n", []),

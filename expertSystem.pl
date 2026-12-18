@@ -9,8 +9,8 @@
 %   3. Exposes diagnose/2 to match a symptom list to a diagnosis
 %   4. Uses multi-symptom rules for more specific diagnoses
 %
-% Load in SWI-Prolog:  ?- [expert_system].
-% Or from the shell:   swipl -s expert_system.pl
+% Load in SWI-Prolog:  ?- [expertSystem].
+% Or from the shell:   swipl -s expertSystem.pl
 % =============================================================================
 
 % -----------------------------------------------------------------------------

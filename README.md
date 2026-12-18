@@ -6,7 +6,7 @@ A simple **computer diagnosis** expert system in Prolog. It maps observed sympto
 
 | Task | Where |
 |------|--------|
-| Facts for symptoms | `symptom/2` in `expert_system.pl` |
+| Facts for symptoms | `symptom/2` in `expertSystem.pl` |
 | Diagnosis rules from symptoms | `diagnosis/2` |
 | `diagnose/2` over a set of symptoms | `diagnose/2` |
 | Complex multi-symptom rules | `complex_diagnosis/2` |
@@ -16,7 +16,7 @@ A simple **computer diagnosis** expert system in Prolog. It maps observed sympto
 Install [SWI-Prolog](https://www.swi-prolog.org/download/stable), then either:
 
 ```bash
-swipl -s expert_system.pl
+swipl -s expertSystem.pl
 ```
 
 or the non-interactive demo:
@@ -29,9 +29,12 @@ Online alternatives (same file): [TutorialsPoint Online Prolog](https://www.tuto
 
 ## Sample queries
 
-After loading `expert_system.pl`:
+After loading `expertSystem.pl`:
 
 ```prolog
+% Load the file (if not opened via double-click)
+?- [expertSystem].
+
 % Single symptom (matches the assignment examples)
 ?- diagnose([wont_turn_on], D).
 D = check_power_supply.
@@ -52,6 +55,6 @@ Press `;` after an answer to see alternatives, or type `a` for all.
 
 ## File layout
 
-- `expert_system.pl` — facts, rules, and `diagnose/2` (submit this)
+- `expertSystem.pl` — facts, rules, and `diagnose/2` (submit this)
 - `demo.pl` — prints a few example runs
 - `README.md` — this file
